@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>죽음이 가르쳐준 것 — 대니얼 데닛의 지적 회고</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&family=Noto+Sans+KR:wght@300;400;500&display=swap');
+
+  :root {
+    --ink: #1a1a1a;
+    --ink-light: #555;
+    --paper: #faf8f4;
+    --accent: #2c5f8a;
+    --accent-warm: #b85c2a;
+    --rule: #d4cfc7;
+    --highlight-bg: #edf3f8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 17px;
+    line-height: 1.85;
+  }
+
+  /* ── Header ── */
+  header {
+    border-bottom: 2px solid var(--ink);
+    padding: 56px 0 40px;
+    text-align: center;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent-warm);
+    border: 1px solid var(--accent-warm);
+    padding: 4px 14px;
+    margin-bottom: 28px;
+  }
+
+  h1 {
+    font-family: 'Noto Serif KR', serif;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+    max-width: 720px;
+    margin: 0 auto 20px;
+  }
+
+  .subtitle {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: var(--ink-light);
+    max-width: 560px;
+    margin: 0 auto 32px;
+  }
+
+  .meta {
+    font-size: 13px;
+    color: var(--ink-light);
+    letter-spacing: 0.04em;
+  }
+
+  /* ── Layout ── */
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ── Opening pull quote ── */
+  .opening {
+    padding: 64px 0 48px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .pull-quote {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 1.45rem;
+    font-weight: 400;
+    line-height: 1.65;
+    color: var(--accent);
+    border-left: 3px solid var(--accent);
+    padding-left: 28px;
+    margin: 0;
+  }
+
+  /* ── Sections ── */
+  .section {
+    padding: 56px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent-warm);
+    margin-bottom: 14px;
+  }
+
+  h2 {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-bottom: 28px;
+    letter-spacing: -0.01em;
+  }
+
+  p {
+    color: var(--ink);
+    margin-bottom: 22px;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  /* ── Inline emphasis block ── */
+  .callout {
+    background: var(--highlight-bg);
+    border-left: 4px solid var(--accent);
+    padding: 24px 28px;
+    margin: 36px 0;
+    border-radius: 0 4px 4px 0;
+  }
+
+  .callout p {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 1.05rem;
+    color: var(--accent);
+    margin: 0;
+    line-height: 1.7;
+  }
+
+  /* ── Comparison table ── */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 36px 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+  }
+
+  thead tr {
+    background: var(--ink);
+    color: var(--paper);
+  }
+
+  thead th {
+    padding: 14px 18px;
+    text-align: left;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+  }
+
+  tbody tr:nth-child(even) { background: #f0ede7; }
+  tbody tr:nth-child(odd) { background: #faf8f4; }
+
+  tbody td {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--rule);
+    line-height: 1.6;
+    vertical-align: top;
+  }
+
+  /* ── Key quotes sidebar style ── */
+  .quote-block {
+    margin: 40px 0;
+    padding: 32px 36px;
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 2px;
+  }
+
+  .quote-block blockquote {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 1.15rem;
+    font-weight: 300;
+    line-height: 1.75;
+    margin-bottom: 16px;
+  }
+
+  .quote-block cite {
+    font-size: 13px;
+    color: #aaa;
+    letter-spacing: 0.06em;
+  }
+
+  /* ── Closing CTA ── */
+  .closing {
+    padding: 72px 0 80px;
+    text-align: center;
+  }
+
+  .closing-question {
+    font-family: 'Noto Serif KR', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.55;
+    color: var(--ink);
+    max-width: 540px;
+    margin: 0 auto 36px;
+  }
+
+  .closing-question em {
+    color: var(--accent-warm);
+    font-style: normal;
+  }
+
+  .book-tag {
+    display: inline-block;
+    background: var(--ink);
+    color: var(--paper);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    padding: 10px 24px;
+    border-radius: 2px;
+  }
+
+  /* ── Divider ── */
+  .divider {
+    text-align: center;
+    margin: 0;
+    color: var(--rule);
+    font-size: 24px;
+    letter-spacing: 0.4em;
+    padding: 8px 0;
+  }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 1.85rem; }
+    .pull-quote { font-size: 1.15rem; }
+    h2 { font-size: 1.4rem; }
+    .quote-block { padding: 24px 20px; }
+    .quote-block blockquote { font-size: 1rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="eyebrow">독서 에세이 · I've Been Thinking</div>
+    <h1>죽음이 가르쳐준 것,<br>그리고 '선함'에 감사하는 법</h1>
+    <p class="subtitle">대니얼 데닛의 회고록이 던지는 질문 — 우리를 살게 하는 것은 무엇인가</p>
+    <p class="meta">Daniel C. Dennett · <em>I've Been Thinking</em> (2023)</p>
+  </div>
+</header>
+
+<main>
+
+  <div class="container">
+
+    <!-- Opening -->
+    <div class="opening">
+      <p class="pull-quote">
+        "신이 아니라 '선함(Goodness)'에 감사합니다. 이 환상적인 인류 문명의 탁월함이 오늘 내가 살아있다는 사실에 실질적인 책임이 있습니다."
+        <br><br>— 대니얼 데닛, 수술 후 에세이 <em>Thank Goodness!</em> 중에서
+      </p>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="section">
+      <p class="section-label">1부 · 생사의 갈림길</p>
+      <h2>요트 위에서 시작된 철학 실험</h2>
+
+      <p>2006년 10월 23일, 메인주의 맥커럴 코브. 대니얼 데닛은 자신의 요트 <em>잔티페(Xanthippe)</em>를 몰며 시즌 마지막 항해를 즐기고 있었다. 무거운 닻줄을 끌어올리던 순간 가슴에 찾아온 미세한 통증. 7년 전 자신을 3중 우회 수술로 이끌었던 그 '조용한 심장마비'의 기억이 스쳤다.</p>
+
+      <p>다음 날 터프츠 대학교 사무실에 출근한 그의 생체 시계는 급격히 무너졌다. 학과 비서가 타이레놀 대신 구급차를 부르는 결정을 내렸고, 병원에서 내려진 진단은 <strong>대동맥 박리(Aortic Dissection)</strong> — 심장에서 뿜어진 혈류가 대동맥 벽을 찢어내는, 목숨을 앗아갈 수 있는 절체절명의 위기였다.</p>
+
+      <p>9시간의 대수술이 이어졌다. 심장-폐 기계를 사용하는 과정에서 뇌 손상(일명 '펌프헤드')을 우려한 데닛은 의료진에게 자신의 뇌, 즉 '사유하는 사물(res cogitans)'을 보호해달라고 강력히 요청했다. 수술 직후 뇌로 가는 혈류를 역전시켜 찌꺼기를 씻어낸 과정을 그는 훗날 글자 그대로의 '세척(literally brainwashed)'이라 표현했다. 뇌가 곧 자아라는 유물론적 신념을 가장 극적인 방식으로 재확인한 순간이었다.</p>
+
+      <div class="callout">
+        <p>"여우굴에는 무신론자가 없다"는 말이 있다. 죽음의 공포 앞에서는 냉철한 무신론자조차 신에게 매달린다는 뜻이다. 그러나 깨어난 이 철학자가 마주한 것은 종교적 회귀가 아니라 전혀 다른 종류의 통찰이었다.</p>
+      </div>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="section">
+      <p class="section-label">2부 · Thank Goodness!</p>
+      <h2>감사의 대상을 바꾸다</h2>
+
+      <p>회복기에 쓴 에세이 <em>"Thank Goodness!"</em>에서 데닛은 우리가 무심코 사용하는 "신께 감사합니다(Thank God!)"라는 표현을 정면으로 다룬다. 그가 감사를 표한 대상은 보이지 않는 초월적 존재가 아니었다. 수천 명의 인간이 정교하게 짜 놓은, 실재하는 <strong>'탁월함의 직물(Fabric of Excellence)'</strong>이었다.</p>
+
+      <p>그가 열거하는 이름들을 보라. 우간다, 케냐, 리베리아, 아이티, 필리핀, 크로아티아, 러시아, 중국, 한국, 인도 출신의 의료 전문가들. 체온을 조절해 뇌 손상을 막아준 관류 전문가(perfusionist), 능숙하게 혈액을 채취한 채혈사(phlebotomist), 병실 청결을 유지한 직원들. 다크론 합성 섬유 튜브와 탄소 섬유 밸브, 그리고 앨런 코맥이 발명한 CT 스캐너. <em>Science</em>, <em>Nature</em>, <em>Lancet</em>의 동료 검토 시스템.</p>
+
+      <p>이 모든 것이 촘촘히 얽혀 그의 생명을 붙들었다. 데닛에게 기도는 "부두(voodoo)"와 같은 헛된 낭비였다. 'Goodness'란 인류가 쌓아 올린 지식과 기술, 그리고 이를 수행하는 인간들의 실질적 탁월함이다.</p>
+
+      <div class="quote-block">
+        <blockquote>"내가 'Thank goodness!'라고 말할 때, 그것은 결코 'Thank God!'의 완곡어구가 아니다. 나는 진심으로 선량함(goodness)에 감사하는 것이다. 이 환상적인 인류 문명의 탁월함이 내가 오늘 살아있는 실질적인 이유다."</blockquote>
+        <cite>— 다니얼 데닛</cite>
+      </div>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="section">
+      <p class="section-label">3부 · 두 개의 도덕 표준</p>
+      <h2>선의만으로는 충분하지 않다</h2>
+
+      <p>데닛은 이 경험을 통해 과학과 종교의 도덕적 기준이 근본적으로 다르다고 주장한다. 현대 의학의 세계에서 <strong>실력이 결여된 선의는 죄악</strong>과 같다. 의사가 "마음만은 선했다"고 말하며 책임을 회피할 수 있는가? 그럴 수 없다.</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>비교 항목</th>
+              <th>과학·의학의 표준</th>
+              <th>종교적 전통의 표준</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>도덕적 책임</td>
+              <td>결과적 정확성과 숙련도</td>
+              <td>선한 마음과 의도</td>
+            </tr>
+            <tr>
+              <td>증거에 대한 태도</td>
+              <td>엄격한 조사와 동료 검증</td>
+              <td>신앙적 도약과 무비판적 수용</td>
+            </tr>
+            <tr>
+              <td>오류 대처</td>
+              <td>공개적 자기 수정과 제도적 교정</td>
+              <td>전통 유지와 신비화된 정당화</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>종교가 사람들에게 일정 수준의 도덕적 위안을 제공할 수는 있다. 하지만 그 어떤 종교도 현대 과학과 의학이 요구하는 수준의 책임 표준을 부과하지 않는다고 그는 말한다. 증거에 기반한 '결과적 책임'과 '끊임없는 자기 수정'을 요구하는 과학의 표준이 윤리적으로 더 고차원적이라는 것이다.</p>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="section">
+      <p class="section-label">4부 · 지적 방법론</p>
+      <h2>'까치'의 두뇌, 그리고 츠메스(Chmess)의 함정</h2>
+
+      <p>데닛은 평생 자신을 "믿기 힘들 정도로 운이 좋았던 사람"이라 칭했다. 하지만 그의 행운은 하늘에서 떨어진 것이 아니었다. 유용한 아이디어를 물어오는 <strong>'까치(magpie)'이자 잡동사니 수집가(pack rat)</strong>처럼, 다른 학문 분야에서 개념과 도구를 빌려와 자신의 '생각의 도구 상자'를 채운 결과였다.</p>
+
+      <p>어머니 루스는 출판사 편집자로서 어린 데닛에게 문장을 '외과적으로' 수정하는 법을 가르쳤다. 하버드에서 콰인의 강의를 들으며 그의 분석적 명료함에 감탄하는 동시에 그의 오류를 수정하겠다는 야심을 품었다. 옥스퍼드에서는 길버트 라일의 지도 아래 '기계 속의 유령' 비판을 심화시켰다. 라일은 그를 이렇게 평했다. <em>"데닛보다 훨씬 영리한 친구들은 많지만, 그는 뱃속에 불(fire in his belly)을 품고 있다."</em></p>
+
+      <div class="callout">
+        <p>행운이란 평소에 유용한 도구들을 성실히 수집해 둔 정신이, 결정적인 순간에 그 도구들을 적재적소에 배치하며 만들어내는 필연적인 마법이다.</p>
+      </div>
+
+      <p>반면 데닛은 학계에 만연한 <strong>'츠메스(Chmess)'</strong>를 강하게 경고한다. 츠메스는 왕이 두 칸 이동할 수 있는 체스다. 지적으로 난해하고 전략이 존재하지만, 이 게임을 하는 사람은 아무도 없다. 실질적 의미가 없는 규칙 놀이에 인생을 허비하는 학자들을 향해 그는 도널드 헵의 말을 인용한다.</p>
+
+      <div class="quote-block">
+        <blockquote>"할 가치가 없는 일이라면 잘할 가치도 없다.<br>(If it's not worth doing, it's not worth doing well.)"</blockquote>
+        <cite>— 도널드 헵(Donald Hebb), 데닛이 즐겨 인용한 말</cite>
+      </div>
+
+      <p>지적 엄밀함은 사치스러운 자원이다. 무의미한 유희에 낭비하는 것은 지성인으로서의 직무 유기라는 것이 그의 생각이다.</p>
+    </div>
+
+    <!-- Section 5 -->
+    <div class="section">
+      <p class="section-label">5부 · 자유 의지와 책임</p>
+      <h2>마법 없이도 자유롭다</h2>
+
+      <p>결정론(Determinism)과 자유 의지는 양립 가능한가? 데닛의 답은 '그렇다'이다. 결정론이 "매 순간 오직 하나의 가능한 미래가 있다"는 것을 의미해도, 그것이 피할 수 없음을 의미하지는 않는다.</p>
+
+      <p>진화는 유기체에게 주변 환경의 위험을 감지하고 피할 수 있는 능력, 즉 <strong>'회피(Avoidance)'</strong>를 부여했다. 정상적인 성인은 수많은 유혹과 방해를 회피하고 자율성을 유지할 수 있는 자기 통제력을 갖추고 있다. 자유 의지란 초자연적인 신비가 아니라, 유능하고 자기 통제가 가능한 성인이 가지는 이 현실적인 능력이다. 그리고 바로 이 자율성이 처벌과 보상의 정당한 근거가 된다.</p>
+    </div>
+
+    <!-- Section 6 -->
+    <div class="section">
+      <p class="section-label">6부 · 인식론적 겸손</p>
+      <h2>"내가 틀렸다면 어쩌지?"</h2>
+
+      <p>노암 촘스키, 존 설, 스티븐 제이 굴드 등 당대의 지적 거인들과 치열한 논쟁을 벌이면서도 데닛이 일관되게 견지한 태도가 있다. 상대의 주장을 공격하기 전, 오히려 그 논리를 <strong>가장 강력하고 설득력 있는 버전으로 재구성</strong>하는 것이다.</p>
+
+      <p>그리고 스스로에게 끊임없이 던지는 질문 — <em>"내가 틀렸다면 어쩌지?(What if I'm wrong?)"</em> 자신이 틀렸을 가능성을 열어두고 타인의 생각을 가장 빛나는 상태로 검토하는 이 태도야말로, 확증 편향에 빠지기 쉬운 현대인들에게 데닛이 남긴 가장 실용적인 유산이다.</p>
+
+      <p>2006년 수술 이후 '덤으로 얻은 삶' 16년 동안 그는 7권의 책을 더 집필하며 지적 탐험을 멈추지 않았다. 상징적인 위안(기도) 대신 실질적인 선행 — 나무 심기, 과학 발전에 기여하기 — 을 실천하는 것이 탁월함의 직물을 짜는 일에 동참하는 길이라고 그는 역설했다.</p>
+    </div>
+
+    <!-- Closing -->
+    <div class="closing">
+      <div class="divider">· · ·</div>
+      <br><br>
+      <p class="closing-question">
+        당신을 오늘 살게 한<br>
+        <em>'인간의 선함'</em>은 무엇이며,<br>
+        당신은 다음 세대를 위해<br>
+        어떤 '선함'을 보태고 있습니까?
+      </p>
+      <p class="meta" style="margin-bottom: 28px;">데닛이 우리에게 남긴 마지막 질문</p>
+      <span class="book-tag">📖 Daniel C. Dennett · I've Been Thinking (2023)</span>
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>
